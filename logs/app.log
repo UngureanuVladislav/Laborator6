@@ -1,0 +1,748 @@
+2026-04-25 10:17:27,356 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 10:17:27,356 - [33mPress CTRL+C to quit[0m
+2026-04-25 10:17:45,408 - Pagina a fost accesata.
+2026-04-25 10:17:45,410 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:17:45,413 - 172.18.0.1 - - [25/Apr/2026 10:17:45] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:17:45,438 - 172.18.0.1 - - [25/Apr/2026 10:17:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-25 10:17:47,135 - Pagina a fost accesata.
+2026-04-25 10:17:47,136 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:17:47,136 - 172.18.0.1 - - [25/Apr/2026 10:17:47] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:17:47,589 - Pagina a fost accesata.
+2026-04-25 10:17:47,591 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:17:47,592 - 172.18.0.1 - - [25/Apr/2026 10:17:47] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:17:48,037 - Pagina a fost accesata.
+2026-04-25 10:17:48,038 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:17:48,039 - 172.18.0.1 - - [25/Apr/2026 10:17:48] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:26:55,384 - Pagina a fost accesata.
+2026-04-25 10:26:55,385 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:26:55,387 - 172.18.0.1 - - [25/Apr/2026 10:26:55] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:06,457 - Pagina a fost accesata.
+2026-04-25 10:27:06,457 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:06,458 - 172.18.0.1 - - [25/Apr/2026 10:27:06] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:07,136 - Pagina a fost accesata.
+2026-04-25 10:27:07,137 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:07,138 - 172.18.0.1 - - [25/Apr/2026 10:27:07] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:07,435 - Pagina a fost accesata.
+2026-04-25 10:27:07,437 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:07,437 - 172.18.0.1 - - [25/Apr/2026 10:27:07] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:07,617 - Pagina a fost accesata.
+2026-04-25 10:27:07,618 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:07,618 - 172.18.0.1 - - [25/Apr/2026 10:27:07] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:10,591 - Pagina a fost accesata.
+2026-04-25 10:27:10,592 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:10,592 - 172.18.0.1 - - [25/Apr/2026 10:27:10] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:10,613 - 172.18.0.1 - - [25/Apr/2026 10:27:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-25 10:27:13,519 - Pagina a fost accesata.
+2026-04-25 10:27:13,519 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:13,520 - 172.18.0.1 - - [25/Apr/2026 10:27:13] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:13,534 - 172.18.0.1 - - [25/Apr/2026 10:27:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-25 10:27:14,146 - Pagina a fost accesata.
+2026-04-25 10:27:14,147 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:14,147 - 172.18.0.1 - - [25/Apr/2026 10:27:14] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:14,159 - 172.18.0.1 - - [25/Apr/2026 10:27:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-25 10:27:14,346 - Pagina a fost accesata.
+2026-04-25 10:27:14,346 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:27:14,347 - 172.18.0.1 - - [25/Apr/2026 10:27:14] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:27:14,359 - 172.18.0.1 - - [25/Apr/2026 10:27:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-25 10:28:39,413 - Pagina a fost accesata.
+2026-04-25 10:28:39,414 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:28:39,415 - 172.18.0.1 - - [25/Apr/2026 10:28:39] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:28:39,964 - Pagina a fost accesata.
+2026-04-25 10:28:39,965 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:28:39,965 - 172.18.0.1 - - [25/Apr/2026 10:28:39] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:28:40,321 - Pagina a fost accesata.
+2026-04-25 10:28:40,321 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:28:40,322 - 172.18.0.1 - - [25/Apr/2026 10:28:40] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:28:40,650 - Pagina a fost accesata.
+2026-04-25 10:28:40,651 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:28:40,651 - 172.18.0.1 - - [25/Apr/2026 10:28:40] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:28:49,789 - Pagina a fost accesata.
+2026-04-25 10:28:49,790 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:28:49,791 - 172.18.0.1 - - [25/Apr/2026 10:28:49] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:29:40,782 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 10:29:40,782 - [33mPress CTRL+C to quit[0m
+2026-04-25 10:29:48,405 - Pagina a fost accesata.
+2026-04-25 10:29:48,407 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:29:48,411 - 172.18.0.1 - - [25/Apr/2026 10:29:48] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:30:20,676 - Pagina a fost accesata.
+2026-04-25 10:30:20,677 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:30:20,678 - 172.18.0.1 - - [25/Apr/2026 10:30:20] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:30:22,040 - Pagina a fost accesata.
+2026-04-25 10:30:22,040 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:30:22,041 - 172.18.0.1 - - [25/Apr/2026 10:30:22] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:30:26,573 - Pagina a fost accesata.
+2026-04-25 10:30:26,574 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:30:26,575 - 172.18.0.1 - - [25/Apr/2026 10:30:26] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:30:26,968 - Pagina a fost accesata.
+2026-04-25 10:30:26,969 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:30:26,970 - 172.18.0.1 - - [25/Apr/2026 10:30:26] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:30:57,197 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 10:30:57,197 - [33mPress CTRL+C to quit[0m
+2026-04-25 10:31:01,767 - Pagina a fost accesata.
+2026-04-25 10:31:01,769 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:31:01,771 - 172.18.0.1 - - [25/Apr/2026 10:31:01] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:31:03,106 - Pagina a fost accesata.
+2026-04-25 10:31:03,106 - Exception on / [GET]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/app/application.py", line 65, in index
+    return render_template_string(HTML_TEMPLATE, messages=messages)
+  File "/usr/local/lib/python3.9/site-packages/flask/templating.py", line 162, in render_template_string
+    template = app.jinja_env.from_string(source)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 1111, in from_string
+    return cls.from_code(self, self.compile(source), gs, None)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "/usr/local/lib/python3.9/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "<unknown>", line 15, in template
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'end'. Jinja was looking for the following tags: 'endfor' or 'else'. The innermost block that needs to be closed is 'for'.
+2026-04-25 10:31:03,107 - 172.18.0.1 - - [25/Apr/2026 10:31:03] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:32:11,020 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 10:32:11,021 - [33mPress CTRL+C to quit[0m
+2026-04-25 10:32:11,022 -  * Restarting with stat
+2026-04-25 10:32:11,148 -  * Debugger is active!
+2026-04-25 10:32:11,153 -  * Debugger PIN: 110-578-488
+2026-04-25 10:32:15,712 - Pagina a fost accesata.
+2026-04-25 10:32:15,721 - 172.18.0.1 - - [25/Apr/2026 10:32:15] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-25 10:32:15,730 - 172.18.0.1 - - [25/Apr/2026 10:32:15] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-04-25 10:32:15,730 - 172.18.0.1 - - [25/Apr/2026 10:32:15] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-04-25 10:32:15,762 - 172.18.0.1 - - [25/Apr/2026 10:32:15] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=e5HbB61x9hJiOTnB5xQW HTTP/1.1" 200 -
+2026-04-25 10:32:15,780 - 172.18.0.1 - - [25/Apr/2026 10:32:15] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-04-25 10:33:21,732 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 10:33:21,732 - [33mPress CTRL+C to quit[0m
+2026-04-25 10:33:21,733 -  * Restarting with stat
+2026-04-25 10:33:21,847 -  * Debugger is active!
+2026-04-25 10:33:21,848 -  * Debugger PIN: 110-578-488
+2026-04-25 10:33:25,767 - Pagina a fost accesata.
+2026-04-25 10:33:25,769 - 172.18.0.1 - - [25/Apr/2026 10:33:25] "GET / HTTP/1.1" 200 -
+2026-04-25 10:33:30,298 - Mesaj nou adaugat: test
+2026-04-25 10:33:30,298 - 172.18.0.1 - - [25/Apr/2026 10:33:30] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 10:33:30,304 - Pagina a fost accesata.
+2026-04-25 10:33:30,305 - 172.18.0.1 - - [25/Apr/2026 10:33:30] "GET / HTTP/1.1" 200 -
+2026-04-25 10:33:33,703 - Mesaj nou adaugat: test2
+2026-04-25 10:33:33,703 - 172.18.0.1 - - [25/Apr/2026 10:33:33] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 10:33:33,709 - Pagina a fost accesata.
+2026-04-25 10:33:33,710 - 172.18.0.1 - - [25/Apr/2026 10:33:33] "GET / HTTP/1.1" 200 -
+2026-04-25 10:33:37,880 - Mesaj nou adaugat: test3
+2026-04-25 10:33:37,881 - 172.18.0.1 - - [25/Apr/2026 10:33:37] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 10:33:37,886 - Pagina a fost accesata.
+2026-04-25 10:33:37,887 - 172.18.0.1 - - [25/Apr/2026 10:33:37] "GET / HTTP/1.1" 200 -
+2026-04-25 10:57:53,891 - Mesaj nou adaugat: толто
+2026-04-25 10:57:53,892 - 172.18.0.1 - - [25/Apr/2026 10:57:53] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 10:57:53,897 - Pagina a fost accesata.
+2026-04-25 10:57:53,899 - 172.18.0.1 - - [25/Apr/2026 10:57:53] "GET / HTTP/1.1" 200 -
+2026-04-25 10:57:54,921 - Mesaj nou adaugat: лтлт
+2026-04-25 10:57:54,922 - 172.18.0.1 - - [25/Apr/2026 10:57:54] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 10:57:54,927 - Pagina a fost accesata.
+2026-04-25 10:57:54,929 - 172.18.0.1 - - [25/Apr/2026 10:57:54] "GET / HTTP/1.1" 200 -
+2026-04-25 10:58:17,334 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 10:58:17,334 - [33mPress CTRL+C to quit[0m
+2026-04-25 10:58:17,334 -  * Restarting with stat
+2026-04-25 10:58:17,451 -  * Debugger is active!
+2026-04-25 10:58:17,451 -  * Debugger PIN: 110-578-488
+2026-04-25 10:58:19,641 - Pagina a fost accesata.
+2026-04-25 10:58:19,643 - 172.18.0.1 - - [25/Apr/2026 10:58:19] "GET / HTTP/1.1" 200 -
+2026-04-25 11:02:52,129 - Mesaj nou adaugat: мдфв
+2026-04-25 11:02:52,129 - 172.18.0.1 - - [25/Apr/2026 11:02:52] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 11:02:52,135 - Pagina a fost accesata.
+2026-04-25 11:02:52,137 - 172.18.0.1 - - [25/Apr/2026 11:02:52] "GET / HTTP/1.1" 200 -
+2026-04-25 11:03:00,503 - Mesaj nou adaugat: 12345
+2026-04-25 11:03:00,504 - 172.18.0.1 - - [25/Apr/2026 11:03:00] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 11:03:00,509 - Pagina a fost accesata.
+2026-04-25 11:03:00,510 - 172.18.0.1 - - [25/Apr/2026 11:03:00] "GET / HTTP/1.1" 200 -
+2026-04-25 11:03:03,270 - Mesaj nou adaugat: 1234
+2026-04-25 11:03:03,270 - 172.18.0.1 - - [25/Apr/2026 11:03:03] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-04-25 11:03:03,276 - Pagina a fost accesata.
+2026-04-25 11:03:03,278 - 172.18.0.1 - - [25/Apr/2026 11:03:03] "GET / HTTP/1.1" 200 -
+2026-04-25 11:03:24,425 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 11:03:24,425 - [33mPress CTRL+C to quit[0m
+2026-04-25 11:03:24,426 -  * Restarting with stat
+2026-04-25 11:03:24,535 -  * Debugger is active!
+2026-04-25 11:03:24,536 -  * Debugger PIN: 110-578-488
+2026-04-25 11:03:30,470 - Pagina a fost accesata.
+2026-04-25 11:03:30,473 - 172.18.0.1 - - [25/Apr/2026 11:03:30] "GET / HTTP/1.1" 200 -
+2026-04-25 11:03:31,440 - Pagina a fost accesata.
+2026-04-25 11:03:31,441 - 172.18.0.1 - - [25/Apr/2026 11:03:31] "GET / HTTP/1.1" 200 -
+2026-04-25 11:03:31,695 - Pagina a fost accesata.
+2026-04-25 11:03:31,696 - 172.18.0.1 - - [25/Apr/2026 11:03:31] "GET / HTTP/1.1" 200 -
+2026-04-25 11:03:51,656 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-04-25 11:03:51,656 - [33mPress CTRL+C to quit[0m
+2026-04-25 11:03:51,657 -  * Restarting with stat
+2026-04-25 11:03:51,771 -  * Debugger is active!
+2026-04-25 11:03:51,771 -  * Debugger PIN: 110-578-488
+2026-04-25 11:03:54,311 - Pagina a fost accesata.
+2026-04-25 11:03:54,314 - 172.18.0.1 - - [25/Apr/2026 11:03:54] "GET / HTTP/1.1" 200 -
+2026-05-20 19:31:58,732 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-05-20 19:31:58,733 - [33mPress CTRL+C to quit[0m
+2026-05-20 19:31:58,734 -  * Restarting with stat
+2026-05-20 19:31:58,977 -  * Debugger is active!
+2026-05-20 19:31:58,978 -  * Debugger PIN: 366-286-832
+2026-05-20 19:32:08,355 - Pagina a fost accesata.
+2026-05-20 19:32:08,361 - 172.18.0.1 - - [20/May/2026 19:32:08] "GET / HTTP/1.1" 200 -
+2026-05-20 19:32:08,422 - 172.18.0.1 - - [20/May/2026 19:32:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-20 19:32:40,748 - Mesaj nou adaugat: vlad
+2026-05-20 19:32:40,749 - 172.18.0.1 - - [20/May/2026 19:32:40] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-05-20 19:32:40,761 - Pagina a fost accesata.
+2026-05-20 19:32:40,764 - 172.18.0.1 - - [20/May/2026 19:32:40] "GET / HTTP/1.1" 200 -
+2026-05-20 20:12:14,957 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-05-20 20:12:14,958 - [33mPress CTRL+C to quit[0m
+2026-05-20 20:12:14,959 -  * Restarting with stat
+2026-05-20 20:12:15,172 -  * Debugger is active!
+2026-05-20 20:12:15,176 -  * Debugger PIN: 756-011-574
+2026-05-20 20:12:22,646 - 172.18.0.1 - - [20/May/2026 20:12:22] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-20 20:12:22,668 - 172.18.0.1 - - [20/May/2026 20:12:22] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-05-20 20:12:22,669 - 172.18.0.1 - - [20/May/2026 20:12:22] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-05-20 20:12:22,683 - 172.18.0.1 - - [20/May/2026 20:12:22] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=lVldJ8XwMkgNQVLbwusT HTTP/1.1" 200 -
+2026-05-20 20:12:22,780 - 172.18.0.1 - - [20/May/2026 20:12:22] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-05-20 20:13:34,985 - Pagina a fost accesată.
+2026-05-20 20:13:34,991 - 172.18.0.1 - - [20/May/2026 20:13:34] "GET / HTTP/1.1" 200 -
+2026-05-20 20:26:22,612 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-05-20 20:26:22,612 - [33mPress CTRL+C to quit[0m
+2026-05-20 20:26:22,615 -  * Restarting with stat
+2026-05-20 20:26:22,980 -  * Debugger is active!
+2026-05-20 20:26:22,982 -  * Debugger PIN: 106-715-881
