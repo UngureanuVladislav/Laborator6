@@ -23,7 +23,7 @@ def get_db_connection():
 HTML_TEMPLATE = """
 <!DOCTYPE html>
 <html>
-<head><title>Laborator 6 test</title></head>
+<head><title>Laborator 6 12test</title></head>
 <body>
     <h2>Adaugă un mesaj:</h2>
     <form method="POST" action="/">
